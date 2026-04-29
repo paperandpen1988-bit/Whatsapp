@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>WhatsApp</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        * {
+            -webkit-tap-highlight-color: transparent;
+            -webkit-touch-callout: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="app">
+        <div class="sidebar">
+            <div class="sidebar-header">
+                <h2>one acadmi</h2>
+            </div>
+            <div class="chat-list">
+                <div class="chat-item active" data-chat="english">
+                    <div class="avatar">📚</div>
+                    <div class="chat-info">
+                        <div class="name">كورس الإنجليزي</div>
+                        <div class="last-message">تذكير: غدًا كورس وامتحان</div>
+                    </div>
+                </div>
+                <div class="chat-item" data-chat="cpp">
+                    <div class="avatar">💻</div>
+                    <div class="chat-info">
+                        <div class="name">كورس C++</div>
+                        <div class="last-message">تذكير: غدًا كورس وامتحان</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="chat-window">
+            <div class="chat-header">
+                <div class="avatar">G1</div>
+                <div class="chat-title">مجموعة الأصدقاء</div>
+            </div>
+            <div class="messages" id="messages">
+                <!-- Fake messages will be loaded here -->
+            </div>
+            <div class="message-input">
+                <input type="text" placeholder="اكتب رسالة..." id="messageInput">
+                <button id="sendButton">إرسال</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
